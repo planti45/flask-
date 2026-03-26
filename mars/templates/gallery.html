@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Колонизация Марса</title>
+</head>
+<body>
+
+<h1>Миссия Колонизация Марса</h1>
+<h2>Пейзажи Марса</h2>
+
+<div>
+    {% for img in images %}
+        <img src="{{ url_for('static', filename='uploads/' + img) }}"
+             width="400" style="margin:10px;">
+    {% endfor %}
+</div>
+
+<h3>Добавить картинку</h3>
+<form method="post" enctype="multipart/form-data">
+    <input type="file" name="file">
+    <button type="submit">Загрузить</button>
+</form>
+
+</body>
+</html>

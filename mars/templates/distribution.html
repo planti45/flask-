@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{{ title }}</title>
+    <link rel="stylesheet" type="text/css" href="static/distribution.css" />
+  </head>
+  <body>
+    <h1>Миссия Колонизация Марса</h1>
+    <h4>И на Марсе будут яблони цвести!</h4>
+
+    <div id="distribution">
+      <h2>Размещение по каютам</h2>
+      {% for astronaut in astronauts %}
+            <p>
+                {{ astronaut }} - Каюта № {{ loop.index }}
+                {% if loop.first %}
+                    - капитан корабля
+                {% endif %}
+            </p>
+        {% endfor %}
+    </div>
+  </body>
+</html>

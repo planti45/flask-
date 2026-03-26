@@ -1,0 +1,14 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#distribution {
+  align-items: center;
+  width: 30%;
+  margin: auto;
+  background-color: lightgray;
+}
+
+#distribution h2 {
+  text-align: center;
+}

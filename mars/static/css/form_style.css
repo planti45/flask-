@@ -1,0 +1,31 @@
+h1 {
+  color: #d9534f; /* Красный цвет Bootstrap */
+  margin-bottom: 0.5rem;
+}
+
+h3.text-muted {
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+label {
+  font-weight: 500;
+}
+
+.form-check-label {
+  font-weight: normal;
+}
+
+.btn-primary {
+  background-color: #d9534f;
+  border-color: #d9534f;
+}
+
+.btn-primary:hover {
+  background-color: #c9302c;
+  border-color: #c9302c;
+}

@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <!-- Bootstrap CSS -->
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
+      integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh"
+      crossorigin="anonymous"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/static/css/form_style.css" />
+
+    <title>Отбор астронавтов</title>
+  </head>
+  <body>
+    <div class="container mt-4">
+      <h1>Анкета претендента</h1>
+      <h3 class="text-muted">на участие в миссии "Колонизация Марса"</h3>
+
+      <form method="GET" class="mt-4">
+        <!-- Фамилия -->
+        <div class="form-group row">
+          <label for="surname" class="col-sm-3 col-form-label">Фамилия</label>
+          <div class="col-sm-9">
+            <input
+              type="text"
+              class="form-control"
+              id="surname"
+              name="surname"
+              required
+            />
+          </div>
+        </div>
+
+        <!-- Имя -->
+        <div class="form-group row">
+          <label for="name" class="col-sm-3 col-form-label">Имя</label>
+          <div class="col-sm-9">
+            <input
+              type="text"
+              class="form-control"
+              id="name"
+              name="name"
+              required
+            />
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="form-group row">
+          <label for="email" class="col-sm-3 col-form-label">Email</label>
+          <div class="col-sm-9">
+            <input
+              type="email"
+              class="form-control"
+              id="email"
+              name="email"
+              required
+            />
+          </div>
+        </div>
+
+        <!-- Образование -->
+        <div class="form-group row">
+          <label for="education" class="col-sm-3 col-form-label"
+            >Образование</label
+          >
+          <div class="col-sm-9">
+            <select class="form-control" name="education" required>
+              <option value="start">Начальное</option>
+              <option value="middle">Среднее</option>
+              <option value="high">Высшее</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Основная профессия -->
+        <div class="form-group row">
+          <label class="col-sm-3 col-form-label">Основная профессия</label>
+          <div class="col-sm-9">
+            <div
+              class="form-check"
+              type="radio"
+              name="explore-engeneer"
+              value="explore-engeneer"
+            >
+              <input
+                class="form-check-input"
+                type="radio"
+                name="explore-engeneer"
+                value="explore-engeneer"
+              />
+              <label class="form-check-label" for="explore-engeneer"
+                >Инженер-исследователь</label
+              >
+            </div>
+            <div
+              class="form-check"
+              type="radio"
+              name="build-engeneer"
+              value="build-engeneer"
+            >
+              <input
+                class="form-check-input"
+                type="radio"
+                name="build-engeneer"
+                value="build-engeneer"
+              />
+              <label class="form-check-label" for="build-engeneer"
+                >Инженер-строитель</label
+              >
+            </div>
+            <div class="form-check" type="radio" name="pilot" value="pilot">
+              <input
+                class="form-check-input"
+                type="radio"
+                name="pilot"
+                value="pilot"
+              />
+              <label class="form-check-label" for="pilot">Пилот</label>
+            </div>
+            <div
+              class="form-check"
+              type="radio"
+              name="meteorologist"
+              value="meteorologist"
+            >
+              <input
+                class="form-check-input"
+                type="radio"
+                name="meteorologist"
+                value="meteorologist"
+              />
+              <label class="form-check-label" for="meteorologist"
+                >Метеоролог</label
+              >
+            </div>
+            <div
+              class="form-check"
+              type="radio"
+              name="life-engeneer"
+              value="life-engeneer"
+            >
+              <input
+                class="form-check-input"
+                type="radio"
+                name="life-engeneer"
+                value="life-engeneer"
+              />
+              <label class="form-check-label" for="life-engeneer"
+                >Инженер по жизнеобеспечению</label
+              >
+            </div>
+            <div
+              class="form-check"
+              type="radio"
+              name="radiodef-engeneer"
+              value="radiodef-engeneer"
+            >
+              <input
+                class="form-check-input"
+                type="radio"
+                name="radiodef-engeneer"
+                value="radiodef-engeneer"
+              />
+              <label class="form-check-label" for="radiodef-engeneer"
+                >Инженер по радиационной защите</label
+              >
+            </div>
+            <div class="form-check" type="radio" name="doctor" value="doctor">
+              <input
+                class="form-check-input"
+                type="radio"
+                name="doctor"
+                value="doctor"
+              />
+              <label class="form-check-label" for="doctor">Врач</label>
+            </div>
+            <div
+              class="form-check"
+              type="radio"
+              name="exo-biologist"
+              value="exo-biologist"
+            >
+              <input
+                class="form-check-input"
+                type="radio"
+                name="exo-biologist"
+                value="exo-biologist"
+              />
+              <label class="form-check-label" for="exo-biologist"
+                >Экзобиолог</label
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Пол -->
+        <div class="form-group row">
+          <label class="col-sm-3 col-form-label">Пол</label>
+          <div class="col-sm-9">
+            <div class="form-check form-check-inline">
+              <input
+                class="form-check-input"
+                type="radio"
+                name="gender"
+                id="gender_male"
+                value="male"
+                required
+              />
+              <label class="form-check-label" for="gender_male">Мужской</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input
+                class="form-check-input"
+                type="radio"
+                name="gender"
+                id="gender_female"
+                value="female"
+                required
+              />
+              <label class="form-check-label" for="gender_female"
+                >Женский</label
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Мотивация -->
+        <div class="form-group row">
+          <label for="motivation" class="col-sm-3 col-form-label"
+            >Почему вы хотите принять участие в миссии?</label
+          >
+          <div class="col-sm-9">
+            <textarea
+              class="form-control"
+              id="motivation"
+              name="motivation"
+              rows="3"
+              required
+            ></textarea>
+          </div>
+        </div>
+
+        <!-- Фотография и кнопка скачивания -->
+        <div class="form-group row">
+          <label for="photo" class="col-sm-3 col-form-label">Фотография</label>
+          <div class="col-sm-9">
+            <div class="custom-file mb-2">
+              <input
+                type="file"
+                class="custom-file-input"
+                id="photo"
+                name="photo"
+                accept="image/*"
+                required
+              />
+              <label class="custom-file-label" for="photo"
+                >Выберите файл...</label
+              >
+            </div>
+            <button
+              type="button"
+              class="btn btn-success btn-block"
+              onclick="downloadPhoto()"
+            >
+              Скачать фотографию
+            </button>
+            <small class="form-text text-muted"
+              >Загрузите фотографию и нажмите кнопку для скачивания</small
+            >
+          </div>
+        </div>
+
+        <!-- Готовность остаться на Марсе -->
+        <div class="form-group row">
+          <label class="col-sm-3 col-form-label"
+            >Готовы ли остаться на Марсе?</label
+          >
+          <div class="col-sm-9">
+            <div class="form-check">
+              <input
+                class="form-check-input"
+                type="radio"
+                name="stay_on_mars"
+                id="stay_yes"
+                value="yes"
+                required
+              />
+              <label class="form-check-label" for="stay_yes">
+                Да, готов(а) остаться навсегда
+              </label>
+            </div>
+            <div class="form-check">
+              <input
+                class="form-check-input"
+                type="radio"
+                name="stay_on_mars"
+                id="stay_no"
+                value="no"
+                required
+              />
+              <label class="form-check-label" for="stay_no">
+                Нет, хочу вернуться на Землю
+              </label>
+            </div>
+            <div class="form-check">
+              <input
+                class="form-check-input"
+                type="radio"
+                name="stay_on_mars"
+                id="stay_undecided"
+                value="undecided"
+                required
+              />
+              <label class="form-check-label" for="stay_undecided">
+                Ещё не решил(а)
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Кнопка отправки -->
+        <div class="form-group row">
+          <div class="col-sm-9 offset-sm-3">
+            <button type="submit" class="btn btn-primary">
+              Отправить заявку
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <!-- Bootstrap JS и зависимости -->
+    <script
+      src="https://code.jquery.com/jquery-3.4.1.slim.min.js"
+      integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+      integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"
+      integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
