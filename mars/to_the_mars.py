@@ -1,5 +1,6 @@
 from flask import Flask
-from flask import render_template, request, redirect, url_for
+from flask import render_template, request, redirect, url_for, json
+from random import randint
 from werkzeug.utils import secure_filename
 import os
 
@@ -89,6 +90,22 @@ def gallery():
     images = os.listdir(app.config['UPLOAD_FOLDER'])
 
     return render_template('gallery.html', images=images)
+
+@app.route('/member')
+def show_members():
+    try:
+        with open('templates/members.json', 'r', encoding='utf-8') as f:
+            members = json.load(f)
+            index = randint(0, len(members["members"]) - 1)
+            member = members["members"][index]
+    except FileNotFoundError:
+        member = {
+            'name': 'Неизвестный астронавт',
+            'role': ['Недоступно', 'Файл members.json не найден'],
+        }
+    return render_template('members.html', member=member)
+        
+    
 
 if __name__ == '__main__':
     app.run(port=8080, host='127.0.0.1', debug=True)

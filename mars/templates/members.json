@@ -1,0 +1,22 @@
+{
+  "members": [
+    {
+      "name": "Alice",
+      "surname": "Smith",
+      "photo": "https://avatars.mds.yandex.net/i?id=e22f5d6f5834986ed93846850154c208_l-4113342-images-thumbs&n=13",
+      "role": ["Командир", "и все"]
+    },
+    {
+      "name": "Bob",
+      "surname": "Johnson",
+      "photo": "https://i.pinimg.com/736x/c2/a6/04/c2a6049b781a8c10daa1e027c1b35043.jpg",
+      "role": ["Пилот корабля", "любит играть с машинками"]
+    },
+    {
+      "name": "Charlie",
+      "surname": "Brown",
+      "photo": "https://static.wikia.nocookie.net/vsbattles/images/f/f0/CharlieBSpng.png/revision/latest?cb=20250813202901",
+      "role": ["Инженер-механик", "не боится пауков"]
+    }
+  ]
+}

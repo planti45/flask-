@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{{ member["role"][0] }}</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/members.css') }}" />
+  </head>
+  <body>
+    <h1>Миссия Колонизация Марса</h1>
+    <h4>И на Марсе будут яблони цвести!</h4>
+    
+    <h2 class="member_info">{{ member["name"] }} {{ member["surname"] }}</h2>
+    <div class="member_info">
+      <img src={{ member["photo"] }} alt="фото">
+      </div>
+    <p class="member_info"> {{ member["role"] | join(", ") }}</p>
+  </body>
+</html>
